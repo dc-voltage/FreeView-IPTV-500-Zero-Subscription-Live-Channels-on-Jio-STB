@@ -1,5 +1,10 @@
 # 🛰️ FreeView-IPTV: 500+ Zero-Subscription Live Channels on Jio STB
 
+> [!CAUTION]
+> **IMPORTANT DISCLAIMER**
+> 
+> This repository and its linked content are strictly for educational and research purposes. We do not support, promote, or encourage any illegal activities or Terms of Service violations. Modifying your ODU/IDU devices or firmware carries inherent risks, including voiding your warranty or permanently bricking your device. Proceed entirely at your own risk. The devices used for this research were obtained from the second-hand/scrap market and are not associated with any active official ISP subscription. We strongly discourage anyone from retaining or modifying equipment that is still under an active service agreement.
+
 [![IPTV](https://img.shields.io/badge/Live_TV-500%2B_Channels-red?logo=youtube&logoColor=white)](#)
 [![No JioFiber Lock](https://img.shields.io/badge/ISP_Lock-Bypassed-brightgreen)](#)
 [![EPG Supported](https://img.shields.io/badge/EPG-Included-blue)](#)
